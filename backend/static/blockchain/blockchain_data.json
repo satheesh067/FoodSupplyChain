@@ -389,5 +389,112 @@
         },
         "previous_hash": "5f242100e4126dc40d1a97c4c4181552a95cd75592e84a94a1a83d7a3fb15a18",
         "hash": "b64d7da5c291a845d475946b85dc6136eccfbcc8069430f43665b16e197af2fb"
+    },
+    {
+        "index": 27,
+        "timestamp": "2025-11-03T04:03:28.300853",
+        "action": "FARMER_TO_RETAILER",
+        "data": {
+            "crop_id": 4,
+            "purchased_crop_id": 17,
+            "from_farmer_id": 9,
+            "to_retailer_id": 10,
+            "quantity": 49.99,
+            "price_per_unit": 300.0,
+            "total_price": 14997.0,
+            "transaction_type": "partial"
+        },
+        "previous_hash": "b64d7da5c291a845d475946b85dc6136eccfbcc8069430f43665b16e197af2fb",
+        "hash": "948a2af8d8bbeca50f06039574e879816a7a8d8a07a5af960dcadc25640dd208"
+    },
+    {
+        "index": 28,
+        "timestamp": "2025-11-07T08:38:23.896886",
+        "action": "DISTRIBUTOR_TO_CUSTOMER",
+        "data": {
+            "crop_id": 16,
+            "from_distributor_id": 11,
+            "to_customer_id": 12,
+            "quantity": 1,
+            "total_price": 138.0
+        },
+        "previous_hash": "948a2af8d8bbeca50f06039574e879816a7a8d8a07a5af960dcadc25640dd208",
+        "hash": "bf5b7b51539fd3bb135f7a11f1c1aa461d729b50bbac5a7bdf35d019a052e558"
+    },
+    {
+        "index": 29,
+        "timestamp": "2025-11-07T08:43:57.695228",
+        "action": "DISTRIBUTOR_TO_CUSTOMER",
+        "data": {
+            "crop_id": 21,
+            "from_distributor_id": 11,
+            "to_customer_id": 12,
+            "quantity": 1,
+            "total_price": 13.8
+        },
+        "previous_hash": "bf5b7b51539fd3bb135f7a11f1c1aa461d729b50bbac5a7bdf35d019a052e558",
+        "hash": "acd41398beeb8c022ee52a39fd2dff9b876f72164dbe2ab0b83cc642d520a64b"
+    },
+    {
+        "index": 30,
+        "timestamp": "2025-11-07T11:50:54.380215",
+        "action": "FARMER_TO_RETAILER",
+        "data": {
+            "crop_id": 18,
+            "purchased_crop_id": 23,
+            "from_farmer_id": 9,
+            "to_retailer_id": 10,
+            "quantity": 10.0,
+            "price_per_unit": 119.976,
+            "total_price": 1199.76,
+            "transaction_type": "partial"
+        },
+        "previous_hash": "acd41398beeb8c022ee52a39fd2dff9b876f72164dbe2ab0b83cc642d520a64b",
+        "hash": "2ea6a51d6c95d35ece8ca4ef7b5aa209758c9375d1e204f75ff6044c6ead12cc"
+    },
+    {
+        "index": 31,
+        "timestamp": "2025-11-07T12:01:09.528323",
+        "action": "FARMER_TO_RETAILER",
+        "data": {
+            "crop_id": 1,
+            "purchased_crop_id": 24,
+            "from_farmer_id": 5,
+            "to_retailer_id": 10,
+            "quantity": 45.0,
+            "price_per_unit": 0.12,
+            "total_price": 5.3999999999999995,
+            "transaction_type": "partial"
+        },
+        "previous_hash": "2ea6a51d6c95d35ece8ca4ef7b5aa209758c9375d1e204f75ff6044c6ead12cc",
+        "hash": "b48b08d2e2cce407241d815d57ba69a529be603cf867894f0d68675be9ff12bb"
+    },
+    {
+        "index": 32,
+        "timestamp": "2025-11-07T16:43:20.761560",
+        "action": "DISTRIBUTOR_TO_CUSTOMER",
+        "data": {
+            "crop_id": 27,
+            "from_distributor_id": 11,
+            "to_customer_id": 12,
+            "quantity": 1,
+            "total_price": 13.8
+        },
+        "previous_hash": "b48b08d2e2cce407241d815d57ba69a529be603cf867894f0d68675be9ff12bb",
+        "hash": "81fbe144a954baabd38e1e47d6a02055ee8fbfcd40fe2d2047d80922c60d655d"
+    },
+    {
+        "index": 33,
+        "timestamp": "2025-11-07T16:43:28.838840",
+        "action": "DISTRIBUTOR_TO_CUSTOMER",
+        "data": {
+            "crop_id": 20,
+            "from_distributor_id": 11,
+            "to_customer_id": 12,
+            "quantity": 5,
+            "total_price": 69.0
+        },
+        "previous_hash": "81fbe144a954baabd38e1e47d6a02055ee8fbfcd40fe2d2047d80922c60d655d",
+        "hash": "26be3197e2adbcf13a55dc0190db5e1ef14645b0025d6739d448b2f94cf0c65a"
     }
 ]
